@@ -1,0 +1,1 @@
+Welkom op de Github pagina van Rotterveenrp, hierop kan je o.a. de serverregels en ban informatie vinden. Kijk op je gemak eens rond. Heb je suggesties? Laat het weten in onze [Discord](https://discord.gg/znNFaPWd5A). Voor andere algemene vragen kan je ook terecht op onze [Website](https://rotterveenrp.nl/).
