@@ -56,7 +56,7 @@ De overtreding van Wet 1.9 (Exploits) zal resulteren in een straf van de 6ᵉ ca
 1.10 - Herkenning
 Iemand herkennen aan zijn of haar gezicht is toegestaan in RotterveenRP. Herken je bijvoorbeeld iemand aan zijn of haar outfit is dit ook toegestaan en dit mag ook gebruikt worden in de roleplay.
 
-Iemand herkennen aan zijn of haar stem is ook toegestaan wanneer diegene geen stemvervormer gebruikt.
+Iemand herkennen aan zijn of haar stem is niet toegestaan.
 
 De overtreding van Wet 1.10 (Herkenning) zal resulteren in een straf van de 1ᵉ categorie die iedere keer na uitvoer opgevoerd word naar de volgende categorie.
 
