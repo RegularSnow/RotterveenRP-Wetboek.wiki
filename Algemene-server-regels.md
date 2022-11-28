@@ -325,5 +325,6 @@ Het scammen bij de witwas is niet toegestaan onder geen enkele voorwaarde.
 Dit is toegestaan, overigens moet hier wel gepaste roleplay van te voren zijn. 
 
 
-3.7 - Dieren
+3.7 - Dieren<br>
 Dieren dienen behandeld te worden zoals jij ze ook in het echt zou behandelen, net zoals in het echt heb je lieve en valse dieren. Dit dient ten allentijden in de RP opgelost te worden. Een dier mag doodgeschopt of geschoten worden maar realisme speelt wel een rol. 
+Mits de roleplay slecht uitgevoerd wordt, kan dit bestraft worden met een 1e categorie staf. Dit valt namelijk ook onder failRP.
