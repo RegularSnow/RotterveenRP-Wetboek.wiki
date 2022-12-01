@@ -77,6 +77,10 @@ De overtreding van Wet 1.12 (Racisme & Taalgebruik) zal resulteren in een straf 
 1.13 - Combatlogging
 Het uitloggen om een roleplay scenario te voorkomen is niet toegestaan. Stel je word overvallen en je logt net uit voordat degene jou kan overvallen valt dit onder combatlogging.
 
+Ook is het verboden om na een RP binnen 20 min je wapen te stashen waar de RP mee gebeurd is. Dit is ten strengste verboden! 
+Mits dit toch gebeurd en grote gevolgen heeft voor de rp kan dit zelfs leiden tot een 3e categorie.
+
+
 Omdat wij streng tegen het combatloggen zijn en het toch vaak gebeurt zullen er vanaf nu consequenties bovenop de ban volgen.
 
 Je complete inventory zal ingeleverd dienen te worden bij het management team.
