@@ -177,6 +177,8 @@ Het opzetten van een deal met de intentie iemand te bestelen van zijn goederen i
 
 De overtreding van Wet 2.1.4 (Rippen) zal resulteren in een straf van de 2ᵉ categorie.
 
+Politie mag ook niet geript worden tenzij er minimaal 10 agenten in de stad zijn.
+
 2.1.5 Tiewraps en boeien
 Aan het vastbinden van iemand met tiewraps of handboeien dient ten alle tijden goede roleplay gekoppeld te zijn. Indien je dus iemand wilt tiewrappen dien jij je aan de volgende dingen te houden:
 Goede roleplay verbinden aan de situatie
