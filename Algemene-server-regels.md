@@ -132,7 +132,7 @@ Overvallen tijdens evenementen
 Overvallen op drugs locatie(s)
 Verkoop via telefoon
 2.1.1 - Daken
-Tijdens het plegen van een overval is het niet toegestaan om derden op een dak te plaatsen om vanaf daar op de overheid te schieten. Het vluchten op daken is tevens wel toegestaan en vanuit daar mag er door de gevluchte persoon uiteraard wel op de overheid geschoten worden indien hij in het scenario gevlucht is en daarop geklommen is. De overtreding van Wet 2.1.1 (Daken) zal resulteren in een straf van de 1ᵉ categorie.
+Tijdens het plegen van een overval is het WEL toegestaan om derden op een dak te plaatsen om vanaf daar op de overheid te schieten. 
 
 2.1.2 - Overvallen & Wapens
 Tijdens het plegen van een overval dien je voor bepaalde dingen ten alle tijden een wapen te hebben. Dit zal hieronder duidelijker vermeld worden. Alle dingen hieronder zijn MINIMAAL vermeld. Het is toegestaan om zwaarder geschut te gebruiken, dit is op eigen risico.
