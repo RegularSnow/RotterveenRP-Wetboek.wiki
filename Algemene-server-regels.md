@@ -200,7 +200,7 @@ De overtreding van Wet 2.1.6 (Campen op een drugs locatie) zal resulteren in een
 2.1.7 - Overvallen op locaties
 Het is binnen RotterveenRP niet toegestaan om personen te rippen op de volgende locaties:
 
-Witwas locatie (waar dit ook is, ook als het via officiële personen gebeurt).
+Witwas locatie (waar dit ook is, ook als het via officiële personen gebeurt tenzij de persoon gezichts bedekkende kleren draagt!).
 De overtreding van Wet 2.1.7 (Overvallen op locaties) zal resulteren in een straf van de 2ᵉ categorie.
 
 2.1.8 - Verkoop via telefoon
