@@ -164,19 +164,17 @@ Het is niet toegestaan om overvallen te starten tijdens evenementen. Ongeacht of
 
 2.1.4 - Spelers overvallen (rippen)
 Het overvallen en/of rippen van spelers is bij deze **toegestaan!** Je mag vanaf nu ten alle tijden een speler overvallen. **Echter** zit hier nog wel steeds de "greenzone" regel aan vast. (Zie Regel 3.8 Greenzones) voor verdere informatie!
+Het opzetten van een deal met de intentie iemand te bestelen van zijn goederen is wel toegestaan (ripdeal).
 
+
+*NIET TOEGESTAAN*
 Iemand forceren zijn/haar kluis leeg te halen in een huis.
 Het bestelen van goederen van standaard jobs (Visser, mijner, houthakker etc.).
-Het Kofferbakken leeghalen van standaard job voertuigen.
+Het leeghalen van de Kofferbakken standaard job voertuigen.
 Custom kentekens van spelers.
 Custom sleutels/pasjes van MLO's.
-
-
-Het opzetten van een deal met de intentie iemand te bestelen van zijn goederen is niet toegestaan (ripdeal).
-
-De overtreding van Wet 2.1.4 (Rippen) zal resulteren in een straf van de 2ᵉ categorie.
-
 Politie mag ook niet geript worden tenzij er minimaal 10 agenten in de stad zijn.
+
 
 2.1.5 Tiewraps en boeien
 Aan het vastbinden van iemand met tiewraps of handboeien dient ten alle tijden goede roleplay gekoppeld te zijn. Indien je dus iemand wilt tiewrappen dien jij je aan de volgende dingen te houden:
@@ -203,7 +201,7 @@ Witwas locatie (waar dit ook is, ook als het via officiële personen gebeurt ten
 De overtreding van Wet 2.1.7 (Overvallen op locaties) zal resulteren in een straf van de 2ᵉ categorie.
 
 2.1.8 - Verkoop via telefoon
-Het is niet toegestaan om illegale goederen te verhandelen via de telefoon. Uiteraard wel via privéberichten met mensen maar niet via marktplaats, twitter etc.
+Het is niet toegestaan om illegale goederen te verhandelen via twitter. Uiteraard wel via privéberichten met mensen maar niet via marktplaats, twitter etc.
 
 Hieronder vallen de onderstaande dingen:
 
