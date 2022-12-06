@@ -61,7 +61,7 @@ Iemand herkennen aan zijn of haar stem is niet toegestaan.
 De overtreding van Wet 1.10 (Herkenning) zal resulteren in een straf van de 1ᵉ categorie die iedere keer na uitvoer opgevoerd word naar de volgende categorie.
 
 1.11 - Voice changers & Soundpad(s)
-Het gebruik maken van een voice changer is toegestaan indien hier goede RP aan is gekoppeld. Wanneer je altijd een voice changer gebruikt voor je stem om anders te klinken is dit echter weer niet toegestaan. Een enkel voorbeeld wanneer je het wel mag gebruiken is wanneer je aan het onderhandelen bent met de politie, je iemand ontvoerd hebt of met andere gelegenheden die goede roleplay bevatten.
+Het gebruik maken van een voice changer is toegestaan indien hier goede RP aan is gekoppeld. Wanneer je altijd een voice changer gebruikt voor je stem om anders te klinken is dit echter weer niet toegestaan. Een enkel voorbeeld wanneer je het wel mag gebruiken is wanneer je aan het onderhandelen bent met de politie, overvallen, rippen, iemand ontvoeren of andere (criminele)activiteiten die goede roleplay bevatten.
 
 Het gebruik maken van een Soundpad is enkel toegestaan tijdens het gebruik van een goed roleplay scenario. Het rondrijden in een auto met een soundpad bijvoorbeeld is weer niet toegestaan. Het gebruik maken van je soundpad voor het afspelen van een stem bijvoorbeeld in onderhandelingen is tevens wel toegestaan.
 
@@ -163,15 +163,14 @@ De overtreding van Wet 2.1.2 (Overvallen & Wapens) zal resulteren in een straf v
 Het is niet toegestaan om overvallen te starten tijdens evenementen. Ongeacht of de voorbedachte gedachten ervan goed of niet waren blijft het verboden tenzij het bij het evenement betrokken is. De overtreding van Wet 2.3 (Overvallen tijdens evenementen) zal resulteren in een straf van de 2ᵉ categorie.
 
 2.1.4 - Spelers overvallen (rippen)
-Het overvallen (rippen) van spelers is toegestaan. Dit echter wel met hieraan bepaalde regels gekoppeld. Er dient ten alle tijden een goede reden achter het overvallen te zitten. Indien dit niet het geval is kunnen hier sancties op gelegd worden. Het rippen van iemand met leger kledij of maskers is daarentegen wel toegestaan. Zodra je iemand overvallen hebt en hij/zij heeft goed meegewerkt dan is het niet toegestaan om diegene van het leven te beroven.
-Er zijn een aantal goederen die niet ingenomen mogen worden van personen, deze staan hieronder vermeld.
+Het overvallen en/of rippen van spelers is bij deze **toegestaan!** Je mag vanaf nu ten alle tijden een speler overvallen. **Echter** zit hier nog wel steeds de "greenzone" regel aan vast. (Zie Regel 3.8 Greenzones) voor verdere informatie!
 
 Iemand forceren zijn/haar kluis leeg te halen in een huis.
 Het bestelen van goederen van standaard jobs (Visser, mijner, houthakker etc.).
 Het Kofferbakken leeghalen van standaard job voertuigen.
 Custom kentekens van spelers.
 Custom sleutels/pasjes van MLO's.
-Er geldt een uitzondering van op het eiland. Hier mag je dus wel mensen overvallen (rippen) zonder gezichtsbedekkende kleding of bovenstaande regels. Echter is het wel nogsteeds niet toegestaan om op de drugslocatie(s) te rippen.
+
 
 Het opzetten van een deal met de intentie iemand te bestelen van zijn goederen is niet toegestaan (ripdeal).
 
@@ -334,3 +333,12 @@ Dit is toegestaan, overigens moet hier wel gepaste roleplay van te voren zijn.
 3.7 - Dieren<br>
 Dieren dienen behandeld te worden zoals jij ze ook in het echt zou behandelen, net zoals in het echt heb je lieve en valse dieren. Dit dient ten allentijden in de RP opgelost te worden. Een dier mag doodgeschopt of geschoten worden maar realisme speelt wel een rol. 
 Mits de roleplay slecht uitgevoerd wordt, kan dit bestraft worden met een 1e categorie staf. Dit valt namelijk ook onder failRP.
+
+3.8 - greenzones<br>
+Witwas locaties<br>
+Drugs Locaties<br>
+UWV<br>
+Cardealer<br>
+CBR<br>
+In ANWB Depot, erbuiten niet.<br>
+Ziekenhuis<br>
