@@ -110,7 +110,7 @@ Het gebruik maken van mods (crosshairs, cheats etc.) of derden is niet toegestaa
 
 Alle modificaties die leiden tot een voordeel zijn verboden.
 
-De overtreding van Wet 1.16 (Third Party Mods) zal resulteren in een straf van de 9ᵉ categorie die iedere keer na uitvoer opgevoerd word naar de volgende categorie.
+De overtreding van Wet 1.16 (Third Party Mods) zal resulteren in een straf van de 5e categorie die iedere keer na uitvoer opgevoerd word naar de volgende categorie.
 
 1.17 - Streamsnipen
 Het gebruik maken van informatie die verkregen is doormiddel van een video of door een livestream op een stream of videoplatvorm is niet toegestaan.
@@ -315,14 +315,12 @@ Het dragen van helmen is toegestaan indien je op een motor, scooter of ander voe
 
 De overtreding van Wet 3.2 (Karakter & Kleding) zal resulteren in een straf van de 1ᵉ categorie die iedere keer na uitvoer opgevoerd word naar de volgende categorie.
 
-3.4 Oplichten (scammen)
-Het oplichten binnen RotterveenRP is toegestaan. 
+3.4 Oplichten (scammen) is toegestaan.
 
-Het oplichten van spelers met minder als 4u speeltijd is niet toegestaan. Hoe je dit kunt herkennen is als ze nog niet kunnen slaan of als ze bijvoorbeeld in een standaard outfit rondlopen.
+Hier zijn wel een aantal uitzonderingen op na, overheidsbanen of spullen mag niet op gescamd worden. 
 
-Het is verboden om mensen op te lichten zonder een goede reden. Hier moet een goede gepaste roleplay reden achter zitten.
+Het oplichten van spelers met minder als 4u speeltijd is staan. Hoe je dit kunt herkennen is als ze nog niet kunnen slaan of als ze bijvoorbeeld in een standaard outfit rondlopen.
 
-Het scammen bij de witwas is niet toegestaan onder geen enkele voorwaarde.
 
 3.6 - Bounties
 Dit is toegestaan, overigens moet hier wel gepaste roleplay van te voren zijn. 
