@@ -101,8 +101,6 @@ Wanneer je bent overleden omwille van wat voor reden dan is het verboden om het 
 
 Wanneer jij bent overleden en je bent gerespawned bij het ziekenhuis is het ten alle tijden verboden om terug te koppelen aan hetzelfde roleplay scenario. Als iemand jou bijvoorbeeld verteld wat er gebeurt is, dan is het ook niet toegestaan om je dit terug te herinneren.
 
-Wanneer je van het leven beroofd bent is het de komende 24 uur hierna niet toegestaan om deel te nemen aan een roleplay scenario tegenover de groep, gang of persoon waardoor je vermoord bent.
-
 De overtreding van Wet 1.15 (New Life Rule) zal resulteren in een straf van de 2ᵉ categorie die iedere keer na uitvoer opgevoerd word naar de volgende categorie.
 
 1.16 - Third Party Mods
