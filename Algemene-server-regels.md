@@ -20,6 +20,8 @@ De overtreding van Wet 1.3 (Verstoring van RP) zal resulteren in een straf van d
 1.4 - Random Deathmatch (RDM)
 Onder de categorie "RDM" valt het vermoorden van een speler zonder enige intentie van kwalitatieve roleplay. Iemand dient ten alle tijden een mogelijkheid hebben om er iets tegen in ruil te doen. Het vermoorden van iemand doormiddel van het naar iemand toelopen, hostagen en gelijk doodschieten is dus ten alle tijden verboden en gaat tegen de regels in.
 
+Wil je iemand doodschieten dan MOET je uitzoeken of dit de juiste persoon is die je zoekt en dan dient vooraf ook de juiste RP te hebben plaatsgevonden, een report over rdm waar de buitenstaander na de revive niks met situatie te maken hebt afhankelijk van de ernst van de zaak wordt er door staff t/m een 3e cat straf opgelegd.
+
 De overtreding van Wet 1.4 (RDM) zal resulteren in een straf van de 2ᵉ categorie die iedere keer na uitvoer opgevoerd word naar de volgende categorie.
 
 1.5 - Vehicle Deathmatch (VDM)
@@ -161,13 +163,20 @@ De overtreding van Wet 2.1.2 (Overvallen & Wapens) zal resulteren in een straf v
 Het is niet toegestaan om overvallen te starten tijdens evenementen. Ongeacht of de voorbedachte gedachten ervan goed of niet waren blijft het verboden tenzij het bij het evenement betrokken is. De overtreding van Wet 2.3 (Overvallen tijdens evenementen) zal resulteren in een straf van de 2ᵉ categorie.
 
 2.1.4 - Spelers overvallen (rippen)
-Het overvallen en/of rippen van spelers is bij deze **toegestaan!** Je mag vanaf nu ten alle tijden een speler overvallen. **Echter** zit hier nog wel steeds de "greenzone" regel aan vast. (Zie Regel 3.8 Greenzones) voor verdere informatie!
+Het overvallen/oplichten/bestelen van mensen is verboden, dit mag alleen wanneer een persoon bezig is met criminele activiteiten en of gezichtsbedekkende kleren draagt en of bezig is met produceren of verhandelen van illegale producten.
+Het stelen/overvallen van bankgeld
+Het bestelen van goederen van standaard jobs (Visser, mijner, houthakker etc.).
+Spelers te overvallen, te ontvoeren of negatief te bejegenen bij het gemeentehuis
+Facturen en/of andere items welke gerelateerd aan een baan zijn
+Overheids voorwerpen
+Onder dwang iemand zijn huis betreden en dan leegroven
+
+**Echter** zit hier nog wel steeds de "greenzone" regel aan vast. (Zie Regel 3.8 Greenzones) voor verdere informatie!
 Het opzetten van een deal met de intentie iemand te bestelen van zijn goederen is wel toegestaan (ripdeal).
 
 
 *NIET TOEGESTAAN*
 Iemand forceren zijn/haar kluis leeg te halen in een huis.
-Het bestelen van goederen van standaard jobs (Visser, mijner, houthakker etc.).
 Het leeghalen van de Kofferbakken standaard job voertuigen.
 Custom kentekens van spelers.
 Custom sleutels/pasjes van MLO's.
@@ -192,11 +201,7 @@ Het is niet toegestaan om mensen te rippen op en rondom drugslocaties. Hiermee w
 
 De overtreding van Wet 2.1.6 (Campen op een drugs locatie) zal resulteren in een straf van de 2ᵉ categorie.
 
-2.1.7 - Overvallen op locaties
-Het is binnen RotterveenRP niet toegestaan om personen te rippen op de volgende locaties:
 
-Witwas locatie (waar dit ook is, ook als het via officiële personen gebeurt tenzij de persoon gezichts bedekkende kleren draagt!).
-De overtreding van Wet 2.1.7 (Overvallen op locaties) zal resulteren in een straf van de 2ᵉ categorie.
 
 2.1.8 - Verkoop via telefoon
 Het is niet toegestaan om illegale goederen te verhandelen via twitter. Uiteraard wel via privéberichten met mensen maar niet via marktplaats, twitter etc.
