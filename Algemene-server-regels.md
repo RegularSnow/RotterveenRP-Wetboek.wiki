@@ -164,23 +164,26 @@ Het is niet toegestaan om overvallen te starten tijdens evenementen. Ongeacht of
 
 2.1.4 - Spelers overvallen (rippen)
 Het overvallen/oplichten/bestelen van mensen is verboden, dit mag alleen wanneer een persoon bezig is met criminele activiteiten en of gezichtsbedekkende kleren draagt en of bezig is met produceren of verhandelen van illegale producten.
-Het stelen/overvallen van bankgeld
-Het bestelen van goederen van standaard jobs (Visser, mijner, houthakker etc.).
-Spelers te overvallen, te ontvoeren of negatief te bejegenen bij het gemeentehuis
-Facturen en/of andere items welke gerelateerd aan een baan zijn
-Overheids voorwerpen
-Onder dwang iemand zijn huis betreden en dan leegroven
 
 **Echter** zit hier nog wel steeds de "greenzone" regel aan vast. (Zie Regel 3.8 Greenzones) voor verdere informatie!
 Het opzetten van een deal met de intentie iemand te bestelen van zijn goederen is wel toegestaan (ripdeal).
 
+Het afpakken van comms via /me is GEEN rippen vanaf nu, als je comms (zoals een porto) daadwerkelijk afpakt valt dat dan pas onder rippen. Zo lang dit NIET gedaan wordt dan mag je altijd gebruik maken van of een vergeetdrankje / goeie stoot of als je het gene niet krijgt wat je wilt dan bestrijden met de dood. 
+Onthoud! Zodra je ook maar IETS afpakt, (ja zelfs water vanaf nu) dan valt dit dus onder rippen en dan mag je NIET een vergeetdrankje en NIET die persoon doodschieten of slaan zodat hij dit vergeet. 
+Na het verkrijgen van informatie mag er altijd een vergeetdrankje of een klap uitgedeeld worden. 
 
 *NIET TOEGESTAAN*
+Het stelen van een (gekleurde) Iphone.
 Iemand forceren zijn/haar kluis leeg te halen in een huis.
 Het leeghalen van de Kofferbakken standaard job voertuigen.
+Spelers te overvallen, te ontvoeren of negatief te bejegenen bij het gemeentehuis
 Custom kentekens van spelers.
 Custom sleutels/pasjes van MLO's.
 Politie mag ook niet geript worden tenzij er minimaal 10 agenten in de stad zijn.
+Het bestelen van goederen van standaard jobs (Visser, mijner, houthakker etc.).
+Overheids voorwerpen
+Facturen en/of andere items welke gerelateerd aan een baan zijn
+
 
 
 2.1.5 Tiewraps en boeien
