@@ -147,6 +147,10 @@ Indien iemand het besluit om een gevangenistransport te onderscheppen dient dege
 
 Er dienen ten alle tijden meer agenten te zijn als hostages en het is niet toegestaan om meer als 1/3 van het totaal aantal agenten in-dienst zijn te ontvoeren.
 
+Afspraken die gemaakt worden in overleg met politie dienen altijd gevolgd te worden, hier mag ook niet over gelogen worden. Bijvoorbeeld: Als met de politie (dit geldt voor beide kanten, zowel crimineel als Politie.) tijdens de onderhandeling met elkaar akkoord geven voor een vrije doorgang dan mag hier absoluut niet over gelogen worden en of afgeweken worden.
+
+Mocht dit niet opgevolgt worden kan dit leiden tot een categorie 4 straf.
+
 Voor het plegen van een overval dient er een minimaal aantal agenten (KMar & Politie) in-dienst te zijn. Deze zullen hieronder vermeld worden.
 
 Winkel: 3+ Agenten
