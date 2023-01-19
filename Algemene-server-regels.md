@@ -329,7 +329,7 @@ De overtreding van Wet 3.2 (Karakter & Kleding) zal resulteren in een straf van 
 
 Hier zijn wel een aantal uitzonderingen op na, overheidsbanen of spullen mag niet op gescamd worden. 
 
-Het oplichten van spelers met minder als 4u speeltijd is staan. Hoe je dit kunt herkennen is als ze nog niet kunnen slaan of als ze bijvoorbeeld in een standaard outfit rondlopen.
+Het oplichten van spelers met minder dan 4u speeltijd is niet toegestaan. Hoe je dit kunt herkennen is als ze nog niet kunnen slaan of als ze bijvoorbeeld in een standaard outfit rondlopen.
 
 
 3.6 - Bounties
