@@ -349,9 +349,6 @@ CBR<br>
 In ANWB Depot, erbuiten niet.<br>
 Ziekenhuis<br>
 
-3.9 - adrenaline<br>
-Als iemand in zijn / haar lichaam op welke plek dan ook geraakt wordt dan valt dit onder de de adrenaline regel. Combat voort zetten mag dus gewoon vanaf nu, er zijn scripts die ervoor zorgen dat iemand die in de benen geraakt wordt sowieso +- 5 seconden ligt. Dit is dan ook de tijd dat iemand (tijdelijk) uitgeschakeld is, anders niet. Iemand die meerdere keren geraakt wordt mag dus zolang de gta physics dit toelaat dus gewoon meedoen aan de combat, dit is zowel voor als na, deze persoon staat dus gewoon stijf van de adrenaline. <br>
-
 Regel 3.10 - De 24 Uur Rule<br>
 
 Deze regel houd in bijvoorbeeld: Een persoon heeft een maatje van je vermoord en je komt er achter wie het is. Dan mag je deze persoon alleen [BINNEN 24 UUR] vanaf wanneer het accident gebeurde terug pakken. Als jij die persoon vermoord en zijn groep zou daar weer achter komen dan hebben hun ook weer 24 uur om iets terug te doen. dus het is nog steeds mogelijk om een lange ruzie te houden indien beide partijen actief zijn.<br>
