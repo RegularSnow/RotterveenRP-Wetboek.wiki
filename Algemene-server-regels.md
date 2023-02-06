@@ -241,7 +241,7 @@ Het vliegen zonder een vliegbrevet is niet toegestaan. Hiermee is het automatisc
 De overtreding van Wet 2.2.2 (Vliegen zonder vliegbrevet) zal resulteren in een straf van de 2ᵉ categorie die iedere keer na uitvoer opgevoerd word naar de volgende categorie.
 
 **2.2.3 - Job menu**
-Het forceren van een job menu van iemand die bij de overheid werkt is WEL toegestaan.
+Het forceren van een job menu van iemand die bij de overheid werkt is NIET toegestaan.
 
 
 **2.2.4 - Corruptie**
