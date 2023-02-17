@@ -1,7 +1,7 @@
 Let op! Dit zijn onze server regels, ondanks dat dit een Freeroam server is betekent dit niet dat er geen regels gelden. 
 Neem ze zorgvuldig door! 
 
-```Straffen:
+Straffen:
 Cat 1: Warning tot 2 uur ban.
 Cat 2: Ban 1 dag
 Cat 3: Ban 3 dagen
