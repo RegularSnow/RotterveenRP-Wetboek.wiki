@@ -341,16 +341,9 @@ Dieren dienen behandeld te worden zoals jij ze ook in het echt zou behandelen, n
 Mits de roleplay slecht uitgevoerd wordt, kan dit bestraft worden met een 1e categorie staf. Dit valt namelijk ook onder failRP.
 
 **3.8 - greenzones<br>**
-Witwas locaties<br>
-Drugs Locaties<br>
 UWV<br>
 Cardealer<br>
 CBR<br>
 In ANWB Depot, erbuiten niet.<br>
 Ziekenhuis<br>
 
-**Regel 3.10 - De 24 Uur Rule<br>**
-
-Deze regel houd in bijvoorbeeld: Een persoon heeft een maatje van je vermoord en je komt er achter wie het is. Dan mag je deze persoon alleen [BINNEN 24 UUR] vanaf wanneer het accident gebeurde terug pakken. Als jij die persoon vermoord en zijn groep zou daar weer achter komen dan hebben hun ook weer 24 uur om iets terug te doen. dus het is nog steeds mogelijk om een lange ruzie te houden indien beide partijen actief zijn.<br>
-
-We doen deze regel erin omdat sommige mensen nog worden vermoord door gebeurtenissen van 2 weken geleden. Als je niet aan deze regel houd dan word daar een toepasselijk straf voor gegeven<br>
